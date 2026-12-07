@@ -1,14 +1,5 @@
 {
-  "builds": [
-    {
-      "src": "learning_site/wsgi.py",
-      "use": "@vercel/python"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "learning_site/wsgi.py"
-    }
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index.py" }
   ]
 }
